@@ -1,0 +1,35 @@
+{
+  "providers": ["claude"],
+  "items": [
+    {
+      "id": "jiaoxie_process_001",
+      "prompt": "Four sequential panels showing traditional jiaoxie (tie-dye) process: Panel 1 - Hands folding and bundling white cotton fabric with red rope and wooden clamps, laid on wooden surface; Panel 2 - Hands submerging the bundled fabric into a deep indigo vat with yellow-green reduced indigo liquid, showing water ripples; Panel 3 - Fabric being lifted out of vat, color transitioning from greenish-yellow to deep blue as it oxidizes in air, droplets falling; Panel 4 - Rope removed, revealing deep indigo fabric with white/light geometric patterns (stripes, diamonds). All panels on clean white background. Vector illustration style with flat colors, clean lines, no shadows or gradients. Educational, step-by-step clarity.",
+      "display": "block",
+      "aspect_ratio": "2.5:1",
+      "style": "vector-illustration",
+      "palette": "cool-corporate",
+      "dpi": 300,
+      "filename": "jiaoxie_process.png"
+    },
+    {
+      "id": "indigo_vat_comparison_002",
+      "prompt": "Side-by-side comparison illustration: LEFT SIDE - Traditional indigo source: indigo plant leaves (蓼蓝) with green foliage, wooden fermentation vat with earthy brown tones, hands harvesting, warm sunlit outdoor setting, artisanal handmade aesthetic; RIGHT SIDE - Synthetic indigo source: clean modern laboratory with glass beakers and bottles of indigo powder/liquid, scientific equipment, white lab table, cool neutral tones, contemporary industrial aesthetic. Center vertical divider line. No text labels. Vector illustration style, flat colors, minimal detail but clear distinction between traditional craft and modern chemistry.",
+      "display": "block",
+      "aspect_ratio": "2.2:1",
+      "style": "vector-illustration",
+      "palette": "cool-corporate",
+      "dpi": 300,
+      "filename": "indigo_vat_comparison.png"
+    },
+    {
+      "id": "chemical_structure_003",
+      "prompt": "Scientific molecular structure diagram of Indigo (C₁₆H₁₀N₂O₂): Show TWO states side-by-side. LEFT - Oxidized indigo: deep blue color, clear molecular structure with rings and bonds, labeled 'Indigo (Oxidized)' beneath, insoluble form. RIGHT - Reduced indigo (Leuco-indigo): greenish-yellow color, same molecular structure but with slight visual difference in bonding representation, labeled 'Indigo (Reduced)' beneath, soluble form. Arrow between showing reduction/oxidation process. Clean, minimal style, educational, professional chemistry diagram aesthetic. White background. No 3D effects, flat design.",
+      "display": "block",
+      "aspect_ratio": "1.5:1",
+      "style": "vector-illustration",
+      "palette": "cool-corporate",
+      "dpi": 300,
+      "filename": "chemical_structure.png"
+    }
+  ]
+}
